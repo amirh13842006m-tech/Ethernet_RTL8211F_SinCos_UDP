@@ -1,0 +1,11 @@
+# GitHub Linguist language & generated-file rules
+# Ensures the repository Languages bar reflects pure project source code
+# (VHDL, Python, Tcl) without Vivado auto-generated IP metadata files.
+
+*.vhd   linguist-language=VHDL
+*.vhdl  linguist-language=VHDL
+*.py    linguist-language=Python
+*.tcl   linguist-language=Tcl
+*.xdc   linguist-language=Tcl
+
+vivado/ip/*.xci linguist-generated=true
