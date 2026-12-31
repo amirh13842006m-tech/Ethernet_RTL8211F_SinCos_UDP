@@ -1,0 +1,43 @@
+# Xilinx / AMD Vivado build & project artifacts
+*.jou
+*.log
+*.str
+*.dmp
+*.xpr
+*.bit
+*.bin
+*.ltx
+*.dcp
+*.rpt
+*.pb
+*.vds
+*.vdi
+*.wdb
+*.wcfg
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.hbs/
+vivado_pid*.str
+webtalk*
+usage_statistics_webtalk.*
+xsim.dir/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
